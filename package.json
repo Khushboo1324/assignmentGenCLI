@@ -1,0 +1,19 @@
+{
+  "name": "cli-esm",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.52.0",
+    "@google/generative-ai": "^0.24.1",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "groq-sdk": "^1.1.2",
+    "openai": "^4.56.0",
+    "readline-sync": "^1.4.10"
+  }
+}
